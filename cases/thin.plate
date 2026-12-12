@@ -1,0 +1,11 @@
+mesh 1 19 0.001 0.019 0.002
+base 10 12 2000000 30
+insert 0 8 1 10 2 4 1200000 32
+control 0.25 1e-8 0.0001 200
+zone strip 0 0 1 19 10 90 0.1 95
+phase reverse 0.6 hold
+edge west flux -500 350
+edge east film 200 25 40
+edge north bath 30 35
+edge south flux 500 -350
+end

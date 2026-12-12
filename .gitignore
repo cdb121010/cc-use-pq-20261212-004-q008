@@ -1,0 +1,5 @@
+build*/
+*.writing
+*.o
+*.a
+/out/

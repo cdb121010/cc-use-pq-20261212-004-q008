@@ -1,0 +1,20 @@
+mesh 40 20 0.1 0.05 0.002
+base 20 12 2000000 20
+insert 15 4 25 16 5 3 2300000 20
+control 0.4 0.000001 0.0001 300
+zone rim 0 0 4 20 38 51 4 55
+zone core 15 4 25 16 36 49 5 52
+phase heat 10 idle
+power 0 0 40 20 55 45
+edge west film 200 20 40
+edge east film 200 20 40
+end
+phase soak 8 hold
+power 0 0 40 20 6 0
+edge west bath 43 43
+edge east bath 43 43
+end
+phase rest 5 idle
+edge south film 260 20 20
+edge north film 260 20 20
+end

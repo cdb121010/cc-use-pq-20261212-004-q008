@@ -1,0 +1,14 @@
+mesh 384 256 0.768 0.512 0.002
+base 9 6 1600000 25
+control 0.2 0.00001 0.0005 200
+insert 120 12 240 240 3 2 1800000 25
+zone left 0 0 120 256 24 35 1.5 39
+zone seam 118 16 125 208 24 35 1.5 39
+phase drive 2 hold
+power 0 0 384 256 1900 1200
+edge east film 500 30 31
+edge north flux 1000 -500
+end
+phase settle 1 hold
+edge south film 400 27 30
+end
